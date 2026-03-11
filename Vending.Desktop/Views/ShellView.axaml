@@ -1,0 +1,39 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+			 xmlns:vm="clr-namespace:Vending.Desktop.ViewModels;assembly=Vending.Desktop"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="Vending.Desktop.Views.ShellView"
+			 x:DataType="vm:ShellViewModel">
+	<Grid ColumnDefinitions="220,*" RowDefinitions="Auto,*">
+
+		<Border Grid.ColumnSpan="2" Background="#1F2937" Padding="12">
+			<TextBlock Text="Vending System"
+					   FontSize ="18"
+					   Foreground="White"/>
+		</Border>
+
+		<Border Grid.Row="1" Background="#2D3748" Padding="12">
+			<StackPanel Spacing="10">
+				<TextBlock Text="Меню"
+                           FontSize="20"
+                           Foreground="White"
+                           Margin="0,0,0,10"/>
+
+				<Button Content="Главная"
+                        Command="{Binding ShowHomeCommand}"/>
+
+				<Button Content="Торговые автоматы"
+                        Command="{Binding ShowMachinesCommand}"/>
+
+				<Button Content="Компании"
+                        Command="{Binding ShowCompaniesCommand}"/>
+			</StackPanel>
+		</Border>
+
+		<Border Grid.Row="1" Grid.Column="1" Padding="20">
+			<ContentControl Content="{Binding CurrentViewModel}"/>
+		</Border>
+	</Grid>
+</UserControl>

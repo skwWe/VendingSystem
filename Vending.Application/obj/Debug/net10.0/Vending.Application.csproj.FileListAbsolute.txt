@@ -1,0 +1,15 @@
+C:\Users\Dom\source\repos\Vending\Vending.Application\bin\Debug\net10.0\Vending.Application.deps.json
+C:\Users\Dom\source\repos\Vending\Vending.Application\bin\Debug\net10.0\Vending.Application.dll
+C:\Users\Dom\source\repos\Vending\Vending.Application\bin\Debug\net10.0\Vending.Application.pdb
+C:\Users\Dom\source\repos\Vending\Vending.Application\bin\Debug\net10.0\Vending.Domain.dll
+C:\Users\Dom\source\repos\Vending\Vending.Application\bin\Debug\net10.0\Vending.Domain.pdb
+C:\Users\Dom\source\repos\Vending\Vending.Application\obj\Debug\net10.0\Vending.Application.csproj.AssemblyReference.cache
+C:\Users\Dom\source\repos\Vending\Vending.Application\obj\Debug\net10.0\Vending.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dom\source\repos\Vending\Vending.Application\obj\Debug\net10.0\Vending.Application.AssemblyInfoInputs.cache
+C:\Users\Dom\source\repos\Vending\Vending.Application\obj\Debug\net10.0\Vending.Application.AssemblyInfo.cs
+C:\Users\Dom\source\repos\Vending\Vending.Application\obj\Debug\net10.0\Vending.Application.csproj.CoreCompileInputs.cache
+C:\Users\Dom\source\repos\Vending\Vending.Application\obj\Debug\net10.0\Vending..9C660C6A.Up2Date
+C:\Users\Dom\source\repos\Vending\Vending.Application\obj\Debug\net10.0\Vending.Application.dll
+C:\Users\Dom\source\repos\Vending\Vending.Application\obj\Debug\net10.0\refint\Vending.Application.dll
+C:\Users\Dom\source\repos\Vending\Vending.Application\obj\Debug\net10.0\Vending.Application.pdb
+C:\Users\Dom\source\repos\Vending\Vending.Application\obj\Debug\net10.0\ref\Vending.Application.dll

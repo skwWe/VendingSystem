@@ -1,0 +1,36 @@
+<UserControl
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:vm="using:Vending.Desktop.ViewModels"
+    x:Class="Vending.Desktop.Views.RegisterView"
+    x:DataType="vm:RegisterViewModel">
+
+	<Border Padding="30"
+            MaxWidth="420"
+            HorizontalAlignment="Center"
+            VerticalAlignment="Center">
+		<StackPanel Spacing="12">
+
+			<TextBlock Text="Регистрация"
+                       FontSize="28"
+                       FontWeight="Bold"/>
+
+			<TextBlock Text="Email"/>
+			<TextBox Text="{Binding Email}" Watermark="Введите email"/>
+
+			<TextBlock Text="Пароль"/>
+			<TextBox Text="{Binding Password}" Watermark="Введите пароль"/>
+
+			<TextBlock Text="Подтверждение пароля"/>
+			<TextBox Text="{Binding ConfirmPassword}" Watermark="Повторите пароль"/>
+
+			<TextBlock Text="{Binding ErrorMessage}"/>
+
+			<Button Content="Зарегистрироваться"
+                    Command="{Binding RegisterCommand}"/>
+
+			<Button Content="Назад ко входу"
+                    Command="{Binding OpenLoginCommand}"/>
+		</StackPanel>
+	</Border>
+</UserControl>

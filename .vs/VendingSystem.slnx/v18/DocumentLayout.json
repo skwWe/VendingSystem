@@ -1,0 +1,438 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dom\\source\\repos\\Vending\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\views\\mainwindow.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\views\\mainwindow.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\views\\homeview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\views\\homeview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\viewmodels\\shellviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\viewmodels\\shellviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\viewmodels\\machinesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\viewmodels\\machinesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\app.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\app.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\views\\homeview.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\views\\homeview.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\views\\shellview.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\views\\shellview.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\views\\shellview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\views\\shellview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\views\\machinesview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\views\\machinesview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\views\\machinesview.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\views\\machinesview.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\views\\companiesview.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\views\\companiesview.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\views\\companiesview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\views\\companiesview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\views\\registerview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\views\\registerview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\views\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\views\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\views\\loginview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\views\\loginview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\viewmodels\\appviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\viewmodels\\appviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\views\\registerview.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\views\\registerview.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\vending.desktop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\vending.desktop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\views\\loginview.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\views\\loginview.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|c:\\users\\dom\\source\\repos\\vending\\vending.desktop\\viewmodels\\companiesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFEF72E7-6EA6-CCE6-E015-F4D331753A7F}|Vending.Desktop\\Vending.Desktop.csproj|solutionrelative:vending.desktop\\viewmodels\\companiesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "Vending.Desktop\\ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "Vending.Desktop\\ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T15:14:29.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ShellViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\ViewModels\\ShellViewModel.cs",
+              "RelativeDocumentMoniker": "Vending.Desktop\\ViewModels\\ShellViewModel.cs",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\ViewModels\\ShellViewModel.cs",
+              "RelativeToolTip": "Vending.Desktop\\ViewModels\\ShellViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T12:49:19.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ViewModelBase.cs",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\ViewModels\\ViewModelBase.cs",
+              "RelativeDocumentMoniker": "Vending.Desktop\\ViewModels\\ViewModelBase.cs",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\ViewModels\\ViewModelBase.cs",
+              "RelativeToolTip": "Vending.Desktop\\ViewModels\\ViewModelBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T12:49:20.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeView.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\HomeView.axaml.cs",
+              "RelativeDocumentMoniker": "Vending.Desktop\\Views\\HomeView.axaml.cs",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\HomeView.axaml.cs",
+              "RelativeToolTip": "Vending.Desktop\\Views\\HomeView.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T12:50:49.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "Vending.Desktop\\Views\\MainWindow.axaml",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\MainWindow.axaml",
+              "RelativeToolTip": "Vending.Desktop\\Views\\MainWindow.axaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-08T13:06:46.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MachinesViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\ViewModels\\MachinesViewModel.cs",
+              "RelativeDocumentMoniker": "Vending.Desktop\\ViewModels\\MachinesViewModel.cs",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\ViewModels\\MachinesViewModel.cs",
+              "RelativeToolTip": "Vending.Desktop\\ViewModels\\MachinesViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T12:49:18.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Vending.Desktop\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "Vending.Desktop\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T14:47:32.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\ViewModels\\HomeViewModel.cs",
+              "RelativeDocumentMoniker": "Vending.Desktop\\ViewModels\\HomeViewModel.cs",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\ViewModels\\HomeViewModel.cs",
+              "RelativeToolTip": "Vending.Desktop\\ViewModels\\HomeViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T12:49:17.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.axaml",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\App.axaml",
+              "RelativeDocumentMoniker": "Vending.Desktop\\App.axaml",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\App.axaml",
+              "RelativeToolTip": "Vending.Desktop\\App.axaml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-08T12:54:32.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\App.axaml.cs",
+              "RelativeDocumentMoniker": "Vending.Desktop\\App.axaml.cs",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\App.axaml.cs",
+              "RelativeToolTip": "Vending.Desktop\\App.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T12:54:53.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeView.axaml",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\HomeView.axaml",
+              "RelativeDocumentMoniker": "Vending.Desktop\\Views\\HomeView.axaml",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\HomeView.axaml",
+              "RelativeToolTip": "Vending.Desktop\\Views\\HomeView.axaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-08T12:50:54.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ShellView.axaml",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\ShellView.axaml",
+              "RelativeDocumentMoniker": "Vending.Desktop\\Views\\ShellView.axaml",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\ShellView.axaml",
+              "RelativeToolTip": "Vending.Desktop\\Views\\ShellView.axaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-08T15:28:48.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ShellView.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\ShellView.axaml.cs",
+              "RelativeDocumentMoniker": "Vending.Desktop\\Views\\ShellView.axaml.cs",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\ShellView.axaml.cs",
+              "RelativeToolTip": "Vending.Desktop\\Views\\ShellView.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T12:47:17.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MachinesView.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\MachinesView.axaml.cs",
+              "RelativeDocumentMoniker": "Vending.Desktop\\Views\\MachinesView.axaml.cs",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\MachinesView.axaml.cs",
+              "RelativeToolTip": "Vending.Desktop\\Views\\MachinesView.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T13:01:57.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MachinesView.axaml",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\MachinesView.axaml",
+              "RelativeDocumentMoniker": "Vending.Desktop\\Views\\MachinesView.axaml",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\MachinesView.axaml",
+              "RelativeToolTip": "Vending.Desktop\\Views\\MachinesView.axaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-08T12:52:50.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CompaniesView.axaml",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\CompaniesView.axaml",
+              "RelativeDocumentMoniker": "Vending.Desktop\\Views\\CompaniesView.axaml",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\CompaniesView.axaml",
+              "RelativeToolTip": "Vending.Desktop\\Views\\CompaniesView.axaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-08T12:49:23.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CompaniesView.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\CompaniesView.axaml.cs",
+              "RelativeDocumentMoniker": "Vending.Desktop\\Views\\CompaniesView.axaml.cs",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\CompaniesView.axaml.cs",
+              "RelativeToolTip": "Vending.Desktop\\Views\\CompaniesView.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T13:02:19.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Program.cs",
+              "RelativeDocumentMoniker": "Vending.Desktop\\Program.cs",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Program.cs",
+              "RelativeToolTip": "Vending.Desktop\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T15:27:26.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RegisterView.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\RegisterView.axaml.cs",
+              "RelativeDocumentMoniker": "Vending.Desktop\\Views\\RegisterView.axaml.cs",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\RegisterView.axaml.cs",
+              "RelativeToolTip": "Vending.Desktop\\Views\\RegisterView.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T15:19:46.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MainWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\MainWindow.axaml.cs",
+              "RelativeDocumentMoniker": "Vending.Desktop\\Views\\MainWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\MainWindow.axaml.cs",
+              "RelativeToolTip": "Vending.Desktop\\Views\\MainWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T13:26:50.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoginView.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\LoginView.axaml.cs",
+              "RelativeDocumentMoniker": "Vending.Desktop\\Views\\LoginView.axaml.cs",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\LoginView.axaml.cs",
+              "RelativeToolTip": "Vending.Desktop\\Views\\LoginView.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T15:19:08.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AppViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\ViewModels\\AppViewModel.cs",
+              "RelativeDocumentMoniker": "Vending.Desktop\\ViewModels\\AppViewModel.cs",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\ViewModels\\AppViewModel.cs",
+              "RelativeToolTip": "Vending.Desktop\\ViewModels\\AppViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T13:33:31.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RegisterView.axaml",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\RegisterView.axaml",
+              "RelativeDocumentMoniker": "Vending.Desktop\\Views\\RegisterView.axaml",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\RegisterView.axaml",
+              "RelativeToolTip": "Vending.Desktop\\Views\\RegisterView.axaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-08T15:16:13.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Vending.Desktop.csproj",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Vending.Desktop.csproj",
+              "RelativeDocumentMoniker": "Vending.Desktop\\Vending.Desktop.csproj",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Vending.Desktop.csproj",
+              "RelativeToolTip": "Vending.Desktop\\Vending.Desktop.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-08T15:23:30.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LoginView.axaml",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\LoginView.axaml",
+              "RelativeDocumentMoniker": "Vending.Desktop\\Views\\LoginView.axaml",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\Views\\LoginView.axaml",
+              "RelativeToolTip": "Vending.Desktop\\Views\\LoginView.axaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-08T15:16:02.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CompaniesViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\ViewModels\\CompaniesViewModel.cs",
+              "RelativeDocumentMoniker": "Vending.Desktop\\ViewModels\\CompaniesViewModel.cs",
+              "ToolTip": "C:\\Users\\Dom\\source\\repos\\Vending\\Vending.Desktop\\ViewModels\\CompaniesViewModel.cs",
+              "RelativeToolTip": "Vending.Desktop\\ViewModels\\CompaniesViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T12:49:13.115Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

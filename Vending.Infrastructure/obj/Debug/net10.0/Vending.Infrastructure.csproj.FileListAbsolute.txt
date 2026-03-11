@@ -1,0 +1,17 @@
+C:\Users\Dom\source\repos\Vending\Vending.Infrastructure\bin\Debug\net10.0\Vending.Infrastructure.deps.json
+C:\Users\Dom\source\repos\Vending\Vending.Infrastructure\bin\Debug\net10.0\Vending.Infrastructure.dll
+C:\Users\Dom\source\repos\Vending\Vending.Infrastructure\bin\Debug\net10.0\Vending.Infrastructure.pdb
+C:\Users\Dom\source\repos\Vending\Vending.Infrastructure\bin\Debug\net10.0\Vending.Application.dll
+C:\Users\Dom\source\repos\Vending\Vending.Infrastructure\bin\Debug\net10.0\Vending.Domain.dll
+C:\Users\Dom\source\repos\Vending\Vending.Infrastructure\bin\Debug\net10.0\Vending.Application.pdb
+C:\Users\Dom\source\repos\Vending\Vending.Infrastructure\bin\Debug\net10.0\Vending.Domain.pdb
+C:\Users\Dom\source\repos\Vending\Vending.Infrastructure\obj\Debug\net10.0\Vending.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Dom\source\repos\Vending\Vending.Infrastructure\obj\Debug\net10.0\Vending.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dom\source\repos\Vending\Vending.Infrastructure\obj\Debug\net10.0\Vending.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Dom\source\repos\Vending\Vending.Infrastructure\obj\Debug\net10.0\Vending.Infrastructure.AssemblyInfo.cs
+C:\Users\Dom\source\repos\Vending\Vending.Infrastructure\obj\Debug\net10.0\Vending.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Dom\source\repos\Vending\Vending.Infrastructure\obj\Debug\net10.0\Vending..2468387D.Up2Date
+C:\Users\Dom\source\repos\Vending\Vending.Infrastructure\obj\Debug\net10.0\Vending.Infrastructure.dll
+C:\Users\Dom\source\repos\Vending\Vending.Infrastructure\obj\Debug\net10.0\refint\Vending.Infrastructure.dll
+C:\Users\Dom\source\repos\Vending\Vending.Infrastructure\obj\Debug\net10.0\Vending.Infrastructure.pdb
+C:\Users\Dom\source\repos\Vending\Vending.Infrastructure\obj\Debug\net10.0\ref\Vending.Infrastructure.dll

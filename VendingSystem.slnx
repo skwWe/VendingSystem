@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Vending.Application/Vending.Application.csproj" />
+  <Project Path="Vending.Desktop/Vending.Desktop.csproj" />
+  <Project Path="Vending.Domain/Vending.Domain.csproj" />
+  <Project Path="Vending.Infrastructure/Vending.Infrastructure.csproj" />
+  <Project Path="Vending.Tests/Vending.Tests.csproj" />
+</Solution>
