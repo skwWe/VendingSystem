@@ -1,41 +1,46 @@
-﻿using CommunityToolkit.Mvvm.ComponentModel;
+﻿using System;
+using System.Threading.Tasks;
+using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
-using System;
-using System.Collections.Generic;
-using System.Text;
+using Vending.Application.Auth;
 
-namespace Vending.Desktop.ViewModels
+namespace Vending.Desktop.ViewModels;
+
+public partial class LoginViewModel : ViewModelBase
 {
-    public partial class LoginViewModel : ViewModelBase
+    private readonly IAuthService _authService;
+    private readonly AppSession _session;
+
+    public event Action? LoginSucceeded;
+
+    public LoginViewModel(IAuthService authService, AppSession session)
     {
-        [ObservableProperty]
-        private string email = string.Empty;
-        [ObservableProperty]
-        private string password = string.Empty;
-        [ObservableProperty]
-        private string errorMessage = string.Empty;
+        _authService = authService;
+        _session = session;
+    }
 
-        public event Action? ShowRegisterRequested;
-        public event Action? LoginSucceeded;
+    [ObservableProperty]
+    private string email = string.Empty;
 
-        [RelayCommand]
-        private void Login()
+    [ObservableProperty]
+    private string password = string.Empty;
+
+    [ObservableProperty]
+    private string errorMessage = string.Empty;
+
+    [RelayCommand]
+    private async Task Login()
+    {
+        var user = await _authService.LoginAsync(Email, Password);
+
+        if (user == null)
         {
-            ErrorMessage = string.Empty;
-
-            if (string.IsNullOrEmpty(Email) || string.IsNullOrEmpty(Password))
-            {
-                ErrorMessage = "Заполните email и password";
-                return;
-            }
-
-            LoginSucceeded?.Invoke();
+            ErrorMessage = "Неверный логин или пароль";
+            return;
         }
 
-        [RelayCommand]
-        private void OpenRegister()
-        {
-            ShowRegisterRequested?.Invoke();
-        }
+        ErrorMessage = string.Empty;
+        _session.CurrentUser = user;
+        LoginSucceeded?.Invoke();
     }
 }

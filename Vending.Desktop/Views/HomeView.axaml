@@ -1,15 +1,183 @@
-<UserControl xmlns="https://github.com/avaloniaui"
-             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-			 xmlns:vm="clr-namespace:Vending.Desktop.ViewModels;assembly=Vending.Desktop"
-             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
-             x:Class="Vending.Desktop.Views.HomeView"
-			 x:DataType="vm:HomeViewModel">
-	<StackPanel Spacing="10">
-		<TextBlock Text="Главная"
-                   FontSize="28"
-                   FontWeight="Bold"/>
-		<TextBlock Text="Это стартовая страница приложения."/>
-	</StackPanel>
+<UserControl
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:vm="clr-namespace:Vending.Desktop.ViewModels"
+    mc:Ignorable="d"
+    x:Class="Vending.Desktop.Views.HomeView"
+    x:DataType="vm:HomeViewModel">
+
+	<Grid RowDefinitions="Auto,*,*" ColumnDefinitions="1.2*,1.2*,1*"
+          RowSpacing="12"
+          ColumnSpacing="12">
+
+		<TextBlock Grid.Row="0"
+                   Grid.ColumnSpan="3"
+                   Text="Личный кабинет. Главная"
+                   FontSize="26"
+                   FontWeight="SemiBold"
+                   Margin="0,0,0,8"/>
+
+		<!-- Эффективность сети -->
+		<Border Grid.Row="1" Grid.Column="0"
+                Background="#DCDCDC"
+                Padding="12">
+			<StackPanel>
+				<TextBlock Text="Эффективность сети"
+                           FontWeight="SemiBold"
+                           Margin="0,0,0,10"/>
+
+				<Grid HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,8">
+					<Ellipse Width="110" Height="110" Fill="#E8E8E8"/>
+					<Arc Width="110"
+                         Height="110"
+                         StartAngle="180"
+                         SweepAngle="130"
+                         Stroke="#21A652"
+                         StrokeThickness="16"/>
+					<TextBlock Text="{Binding NetworkEfficiencyPercent, StringFormat='{}{0}%'}"
+                               HorizontalAlignment="Center"
+                               VerticalAlignment="Center"
+                               FontSize="18"
+                               FontWeight="Bold"/>
+				</Grid>
+
+				<TextBlock Text="работающие автоматы"
+                           HorizontalAlignment="Center"
+                           Foreground="#666666"/>
+			</StackPanel>
+		</Border>
+
+		<!-- Состояние сети -->
+		<Border Grid.Row="1" Grid.Column="1"
+                Background="#DCDCDC"
+                Padding="12">
+			<StackPanel>
+				<TextBlock Text="Состояние сети"
+                           FontWeight="SemiBold"
+                           Margin="0,0,0,10"/>
+
+				<Grid HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,8">
+					<Ellipse Width="110" Height="110" Fill="#E8E8E8"/>
+					<Ellipse Width="110"
+                             Height="110"
+                             Stroke="#1396D3"
+                             StrokeThickness="16"/>
+					<Ellipse Width="70" Height="70" Fill="#DCDCDC"/>
+					<TextBlock Text="{Binding NetworkStatePercent, StringFormat='{}{0}%'}"
+                               HorizontalAlignment="Center"
+                               VerticalAlignment="Center"
+                               FontSize="18"
+                               FontWeight="Bold"/>
+				</Grid>
+
+				<TextBlock Text="в нормальном состоянии"
+                           HorizontalAlignment="Center"
+                           Foreground="#666666"/>
+			</StackPanel>
+		</Border>
+
+		<!-- Сводка -->
+		<Border Grid.Row="1" Grid.Column="2"
+                Background="#DCDCDC"
+                Padding="12">
+			<StackPanel Spacing="6">
+				<TextBlock Text="Сводка"
+                           FontWeight="SemiBold"
+                           Margin="0,0,0,10"/>
+
+				<Grid ColumnDefinitions="*,Auto">
+					<TextBlock Text="Всего ТА"/>
+					<TextBlock Grid.Column="1" Text="{Binding TotalMachines}"/>
+				</Grid>
+
+				<Grid ColumnDefinitions="*,Auto">
+					<TextBlock Text="Активных ТА"/>
+					<TextBlock Grid.Column="1" Text="{Binding ActiveMachines}"/>
+				</Grid>
+
+				<Grid ColumnDefinitions="*,Auto">
+					<TextBlock Text="Компаний"/>
+					<TextBlock Grid.Column="1" Text="{Binding CompaniesCount}"/>
+				</Grid>
+
+				<Grid ColumnDefinitions="*,Auto">
+					<TextBlock Text="Товаров"/>
+					<TextBlock Grid.Column="1" Text="{Binding ProductsCount}"/>
+				</Grid>
+
+				<Grid ColumnDefinitions="*,Auto">
+					<TextBlock Text="Выручка"/>
+					<TextBlock Grid.Column="1" Text="{Binding TotalRevenue}"/>
+				</Grid>
+			</StackPanel>
+		</Border>
+
+		<!-- Динамика продаж -->
+		<Border Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="2"
+                Background="#DCDCDC"
+                Padding="12">
+			<StackPanel>
+				<TextBlock Text="Динамика продаж за последние 10 дней"
+                           FontWeight="SemiBold"
+                           Margin="0,0,0,10"/>
+
+				<Border Background="#ECECEC" Padding="12">
+					<Grid RowDefinitions="*,Auto">
+						<ItemsControl ItemsSource="{Binding SalesBars}">
+							<ItemsControl.ItemsPanel>
+								<ItemsPanelTemplate>
+									<StackPanel Orientation="Horizontal"
+                                                VerticalAlignment="Bottom"
+                                                Spacing="10"/>
+								</ItemsPanelTemplate>
+							</ItemsControl.ItemsPanel>
+
+							<ItemsControl.ItemTemplate>
+								<DataTemplate>
+									<StackPanel VerticalAlignment="Bottom" Spacing="6">
+										<Border Width="26"
+                                                Height="{Binding Height}"
+                                                Background="#71B7E6"
+                                                VerticalAlignment="Bottom"/>
+										<TextBlock Text="{Binding Label}"
+                                                   FontSize="10"
+                                                   HorizontalAlignment="Center"/>
+									</StackPanel>
+								</DataTemplate>
+							</ItemsControl.ItemTemplate>
+						</ItemsControl>
+					</Grid>
+				</Border>
+			</StackPanel>
+		</Border>
+
+		<!-- Новости -->
+		<Border Grid.Row="2" Grid.Column="2"
+                Background="#DCDCDC"
+                Padding="12">
+			<StackPanel>
+				<TextBlock Text="Новости"
+                           FontWeight="SemiBold"
+                           Margin="0,0,0,10"/>
+
+				<ItemsControl ItemsSource="{Binding News}">
+					<ItemsControl.ItemTemplate>
+						<DataTemplate>
+							<Grid ColumnDefinitions="90,*" Margin="0,0,0,8">
+								<TextBlock Text="{Binding Date}"
+                                           Foreground="#555555"
+                                           FontSize="11"/>
+								<TextBlock Grid.Column="1"
+                                           Text="{Binding Title}"
+                                           TextWrapping="Wrap"
+                                           FontSize="11"/>
+							</Grid>
+						</DataTemplate>
+					</ItemsControl.ItemTemplate>
+				</ItemsControl>
+			</StackPanel>
+		</Border>
+	</Grid>
 </UserControl>

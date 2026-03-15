@@ -13,3 +13,4 @@ C:\Users\Dom\source\repos\Vending\Vending.Application\obj\Debug\net10.0\Vending.
 C:\Users\Dom\source\repos\Vending\Vending.Application\obj\Debug\net10.0\refint\Vending.Application.dll
 C:\Users\Dom\source\repos\Vending\Vending.Application\obj\Debug\net10.0\Vending.Application.pdb
 C:\Users\Dom\source\repos\Vending\Vending.Application\obj\Debug\net10.0\ref\Vending.Application.dll
+C:\Users\Dom\source\repos\Vending\Vending.Application\obj\Debug\net10.0\Vending.Application.sourcelink.json

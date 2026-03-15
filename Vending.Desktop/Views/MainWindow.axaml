@@ -1,14 +1,15 @@
 <Window
     xmlns="https://github.com/avaloniaui"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-    xmlns:views="clr-namespace:Vending.Dekstop.Views;assembly=Vending.Desktop"
-	xmlns:vm="using:Vending.Desktop.ViewModels"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:vm="clr-namespace:Vending.Desktop.ViewModels"
+    mc:Ignorable="d"
     x:Class="Vending.Desktop.Views.MainWindow"
-	x:DataType="vm:AppViewModel"
-    Width="1200"
-    Height="700"
-    Title="Vending System">
+    x:DataType="vm:AppViewModel"
+    Title="Vending"
+    Width="1000"
+    Height="700">
 
 	<ContentControl Content="{Binding CurrentViewModel}" />
-
 </Window>

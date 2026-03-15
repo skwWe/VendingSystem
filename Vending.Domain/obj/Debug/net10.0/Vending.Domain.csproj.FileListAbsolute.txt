@@ -9,3 +9,5 @@ C:\Users\Dom\source\repos\Vending\Vending.Domain\obj\Debug\net10.0\Vending.Domai
 C:\Users\Dom\source\repos\Vending\Vending.Domain\obj\Debug\net10.0\refint\Vending.Domain.dll
 C:\Users\Dom\source\repos\Vending\Vending.Domain\obj\Debug\net10.0\Vending.Domain.pdb
 C:\Users\Dom\source\repos\Vending\Vending.Domain\obj\Debug\net10.0\ref\Vending.Domain.dll
+C:\Users\Dom\source\repos\Vending\Vending.Domain\obj\Debug\net10.0\Vending.Domain.sourcelink.json
+C:\Users\Dom\source\repos\Vending\Vending.Domain\obj\Debug\net10.0\Vending.Domain.csproj.AssemblyReference.cache

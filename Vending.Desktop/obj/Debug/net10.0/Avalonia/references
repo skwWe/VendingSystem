@@ -1,5 +1,6 @@
 C:\Users\Dom\.nuget\packages\avalonia\11.3.12\ref\net8.0\Avalonia.Base.dll
 C:\Users\Dom\.nuget\packages\avalonia.controls.colorpicker\11.3.12\lib\net8.0\Avalonia.Controls.ColorPicker.dll
+C:\Users\Dom\.nuget\packages\avalonia.controls.datagrid\11.3.12\lib\net8.0\Avalonia.Controls.DataGrid.dll
 C:\Users\Dom\.nuget\packages\avalonia\11.3.12\ref\net8.0\Avalonia.Controls.dll
 C:\Users\Dom\.nuget\packages\avalonia\11.3.12\ref\net8.0\Avalonia.DesignerSupport.dll
 C:\Users\Dom\.nuget\packages\avalonia.desktop\11.3.12\lib\net8.0\Avalonia.Desktop.dll
@@ -26,12 +27,26 @@ C:\Users\Dom\.nuget\packages\communitytoolkit.mvvm\8.4.0\lib\net8.0\CommunityToo
 C:\Users\Dom\.nuget\packages\harfbuzzsharp\8.3.1.1\lib\net8.0\HarfBuzzSharp.dll
 C:\Users\Dom\.nuget\packages\microcom.runtime\0.11.0\lib\net5.0\MicroCom.Runtime.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.2\ref\net10.0\Microsoft.CSharp.dll
+C:\Users\Dom\.nuget\packages\microsoft.entityframeworkcore.abstractions\10.0.5\lib\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Dom\.nuget\packages\microsoft.entityframeworkcore\10.0.5\lib\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Dom\.nuget\packages\microsoft.entityframeworkcore.relational\10.0.4\lib\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Dom\.nuget\packages\microsoft.extensions.caching.abstractions\10.0.5\lib\net10.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Dom\.nuget\packages\microsoft.extensions.caching.memory\10.0.5\lib\net10.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Dom\.nuget\packages\microsoft.extensions.configuration.abstractions\10.0.4\lib\net10.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Dom\.nuget\packages\microsoft.extensions.dependencyinjection.abstractions\10.0.5\lib\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Dom\.nuget\packages\microsoft.extensions.dependencyinjection\10.0.5\lib\net10.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Dom\.nuget\packages\microsoft.extensions.logging.abstractions\10.0.5\lib\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Dom\.nuget\packages\microsoft.extensions.logging\10.0.5\lib\net10.0\Microsoft.Extensions.Logging.dll
+C:\Users\Dom\.nuget\packages\microsoft.extensions.options\10.0.5\lib\net10.0\Microsoft.Extensions.Options.dll
+C:\Users\Dom\.nuget\packages\microsoft.extensions.primitives\10.0.5\lib\net10.0\Microsoft.Extensions.Primitives.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.2\ref\net10.0\Microsoft.VisualBasic.Core.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.2\ref\net10.0\Microsoft.VisualBasic.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.2\ref\net10.0\Microsoft.Win32.Primitives.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.2\ref\net10.0\Microsoft.Win32.Registry.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.2\ref\net10.0\mscorlib.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.2\ref\net10.0\netstandard.dll
+C:\Users\Dom\.nuget\packages\npgsql\10.0.2\lib\net10.0\Npgsql.dll
+C:\Users\Dom\.nuget\packages\npgsql.entityframeworkcore.postgresql\10.0.1\lib\net10.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
 C:\Users\Dom\.nuget\packages\skiasharp\2.88.9\lib\net6.0\SkiaSharp.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.2\ref\net10.0\System.AppContext.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.2\ref\net10.0\System.Buffers.dll

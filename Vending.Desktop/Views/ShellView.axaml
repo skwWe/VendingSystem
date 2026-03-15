@@ -1,39 +1,126 @@
-<UserControl xmlns="https://github.com/avaloniaui"
-             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-			 xmlns:vm="clr-namespace:Vending.Desktop.ViewModels;assembly=Vending.Desktop"
-             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
-             x:Class="Vending.Desktop.Views.ShellView"
-			 x:DataType="vm:ShellViewModel">
-	<Grid ColumnDefinitions="220,*" RowDefinitions="Auto,*">
+<UserControl
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:vm="clr-namespace:Vending.Desktop.ViewModels"
+    mc:Ignorable="d"
+    x:Class="Vending.Desktop.Views.ShellView"
+    x:DataType="vm:ShellViewModel">
 
-		<Border Grid.ColumnSpan="2" Background="#1F2937" Padding="12">
-			<TextBlock Text="Vending System"
-					   FontSize ="18"
-					   Foreground="White"/>
+	<Grid RowDefinitions="48,*" ColumnDefinitions="220,*" Background="#E9E9E9">
+
+		<Border Grid.Row="0" Grid.Column="0" Background="#D9D9D9" BorderBrush="#BFBFBF" BorderThickness="0,0,1,1">
+			<TextBlock Text="Лого"
+                       VerticalAlignment="Center"
+                       Margin="24,0,0,0"
+                       FontWeight="SemiBold"
+                       FontSize="16"/>
 		</Border>
 
-		<Border Grid.Row="1" Background="#2D3748" Padding="12">
-			<StackPanel Spacing="10">
-				<TextBlock Text="Меню"
-                           FontSize="20"
+		<Border Grid.Row="0" Grid.Column="1" Background="#0F0F10">
+			<Grid ColumnDefinitions="40,*,Auto,Auto" Margin="12,0">
+				<TextBlock Grid.Column="0"
+                           Text="☰"
                            Foreground="White"
-                           Margin="0,0,0,10"/>
+                           VerticalAlignment="Center"
+                           FontSize="16"/>
 
-				<Button Content="Главная"
-                        Command="{Binding ShowHomeCommand}"/>
+				<TextBlock Grid.Column="1"
+                           Text="ООО Торговые Автоматы"
+                           Foreground="White"
+                           VerticalAlignment="Center"
+                           FontSize="16"
+                           FontWeight="SemiBold"/>
 
-				<Button Content="Торговые автоматы"
-                        Command="{Binding ShowMachinesCommand}"/>
+				<TextBlock Grid.Column="2"
+                           Text="{Binding PageTitle}"
+                           Foreground="#CFCFCF"
+                           VerticalAlignment="Center"
+                           Margin="0,0,16,0"/>
 
-				<Button Content="Компании"
-                        Command="{Binding ShowCompaniesCommand}"/>
+				<TextBlock Grid.Column="3"
+                           Text="Администратор"
+                           Foreground="White"
+                           VerticalAlignment="Center"/>
+			</Grid>
+		</Border>
+
+		<Border Grid.Row="1" Grid.Column="0" Background="#111826">
+			<StackPanel Margin="0,14,0,0">
+
+				<TextBlock Text="Навигация"
+                           Foreground="#7F8A9A"
+                           Margin="14,0,0,12"
+                           FontSize="12"/>
+
+				<Button Command="{Binding ShowHomeCommand}"
+                        Background="Transparent"
+                        BorderBrush="Transparent"
+                        HorizontalContentAlignment="Stretch"
+                        Padding="12,10">
+					<StackPanel Orientation="Horizontal" Spacing="10">
+						<TextBlock Text="⌂" Foreground="White"/>
+						<TextBlock Text="Главная" Foreground="White"/>
+					</StackPanel>
+				</Button>
+
+				<Button Background="Transparent"
+                        BorderBrush="Transparent"
+                        HorizontalContentAlignment="Stretch"
+                        Padding="12,10">
+					<StackPanel Orientation="Horizontal" Spacing="10">
+						<TextBlock Text="◌" Foreground="White"/>
+						<TextBlock Text="Монитор ТА" Foreground="White"/>
+					</StackPanel>
+				</Button>
+
+				<Button Background="Transparent"
+                        BorderBrush="Transparent"
+                        HorizontalContentAlignment="Stretch"
+                        Padding="12,10">
+					<StackPanel Orientation="Horizontal" Spacing="10">
+						<TextBlock Text="▣" Foreground="White"/>
+						<TextBlock Text="Детальные отчеты" Foreground="White"/>
+					</StackPanel>
+				</Button>
+
+				<Button Background="Transparent"
+                        BorderBrush="Transparent"
+                        HorizontalContentAlignment="Stretch"
+                        Padding="12,10">
+					<StackPanel Orientation="Horizontal" Spacing="10">
+						<TextBlock Text="◍" Foreground="White"/>
+						<TextBlock Text="Учет ТМЦ" Foreground="White"/>
+					</StackPanel>
+				</Button>
+
+				<Button Command="{Binding ShowMachinesCommand}"
+                        Background="Transparent"
+                        BorderBrush="Transparent"
+                        HorizontalContentAlignment="Stretch"
+                        Padding="12,10">
+					<StackPanel Orientation="Horizontal" Spacing="10">
+						<TextBlock Text="⚙" Foreground="White"/>
+						<TextBlock Text="Торговые автоматы" Foreground="White"/>
+					</StackPanel>
+				</Button>
+
+				<Button Command="{Binding ShowCompaniesCommand}"
+                        Background="Transparent"
+                        BorderBrush="Transparent"
+                        HorizontalContentAlignment="Stretch"
+                        Padding="12,10">
+					<StackPanel Orientation="Horizontal" Spacing="10">
+						<TextBlock Text="▤" Foreground="White"/>
+						<TextBlock Text="Компании" Foreground="White"/>
+					</StackPanel>
+				</Button>
 			</StackPanel>
 		</Border>
 
-		<Border Grid.Row="1" Grid.Column="1" Padding="20">
-			<ContentControl Content="{Binding CurrentViewModel}"/>
+		<Border Grid.Row="1" Grid.Column="1" Background="#EFEFEF" Padding="18">
+			<ContentControl Content="{Binding CurrentViewModel}" />
 		</Border>
 	</Grid>
 </UserControl>

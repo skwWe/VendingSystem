@@ -1,15 +1,132 @@
-<UserControl xmlns="https://github.com/avaloniaui"
-             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-			 xmlns:vm="clr-namespace:Vending.Desktop.ViewModels;assembly=Vending.Desktop"
-             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
-             x:Class="Vending.Desktop.Views.CompaniesView"
-			 x:DataType="vm:CompaniesViewModel">
-	<StackPanel Spacing="10">
-		<TextBlock Text="Компании"
-                   FontSize="28"
-                   FontWeight="Bold"/>
-		<TextBlock Text="Здесь позже будет список компаний."/>
-	</StackPanel>
+<UserControl
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:vm="clr-namespace:Vending.Desktop.ViewModels"
+    x:Class="Vending.Desktop.Views.CompaniesView"
+    x:DataType="vm:CompaniesViewModel">
+
+	<Grid RowDefinitions="Auto,Auto,*,Auto" ColumnDefinitions="*" Margin="24">
+
+		<TextBlock Grid.Row="0"
+                   Text="Компании"
+                   FontSize="30"
+                   FontWeight="Bold"
+                   Foreground="#1F2937"
+                   Margin="0,0,0,18"/>
+
+		<Grid Grid.Row="1" ColumnDefinitions="2*,1.4*,1.4*" ColumnSpacing="16" Margin="0,0,0,16">
+
+			<Border Background="White"
+                    CornerRadius="10"
+                    Padding="16"
+                    BoxShadow="0 2 8 0 #16000000">
+				<StackPanel Spacing="10">
+					<TextBlock Text="Поиск"
+                               FontSize="16"
+                               FontWeight="SemiBold"
+                               Foreground="#111827"/>
+					<TextBox Text="{Binding SearchText}"
+                             Watermark="Введите название компании"/>
+					<Button Content="Обновить"
+                            Command="{Binding LoadCommand}"
+                            HorizontalAlignment="Left"/>
+				</StackPanel>
+			</Border>
+
+			<Border Grid.Column="1"
+                    Background="White"
+                    CornerRadius="10"
+                    Padding="16"
+                    BoxShadow="0 2 8 0 #16000000">
+				<StackPanel Spacing="10">
+					<TextBlock Text="Добавить компанию"
+                               FontSize="16"
+                               FontWeight="SemiBold"
+                               Foreground="#111827"/>
+					<TextBox Text="{Binding NewCompanyName}"
+                             Watermark="Название компании"/>
+					<Button Content="Добавить"
+                            Command="{Binding AddCompanyCommand}"
+                            HorizontalAlignment="Left"/>
+				</StackPanel>
+			</Border>
+
+			<Border Grid.Column="2"
+                    Background="White"
+                    CornerRadius="10"
+                    Padding="16"
+                    BoxShadow="0 2 8 0 #16000000">
+				<StackPanel Spacing="10">
+					<TextBlock Text="Редактирование"
+                               FontSize="16"
+                               FontWeight="SemiBold"
+                               Foreground="#111827"/>
+					<TextBox Text="{Binding SelectedCompanyName}"
+                             Watermark="Новое название"/>
+					<StackPanel Orientation="Horizontal" Spacing="8">
+						<Button Content="Сохранить"
+                                Command="{Binding UpdateCompanyCommand}"/>
+						<Button Content="Удалить"
+                                Command="{Binding DeleteCompanyCommand}"/>
+					</StackPanel>
+				</StackPanel>
+			</Border>
+		</Grid>
+
+		<Border Grid.Row="2"
+                Background="White"
+                CornerRadius="10"
+                Padding="12"
+                BoxShadow="0 2 8 0 #16000000">
+			<Grid RowDefinitions="Auto,*">
+
+				<Grid ColumnDefinitions="2.2*,5*,2*" Margin="8,4,8,10">
+					<TextBlock Grid.Column="0"
+                               Text="ID"
+                               FontWeight="Bold"
+                               Foreground="#374151"/>
+					<TextBlock Grid.Column="1"
+                               Text="Название"
+                               FontWeight="Bold"
+                               Foreground="#374151"/>
+					<TextBlock Grid.Column="2"
+                               Text="Дата создания"
+                               FontWeight="Bold"
+                               Foreground="#374151"/>
+				</Grid>
+
+				<ListBox Grid.Row="1"
+                         ItemsSource="{Binding Companies}"
+                         SelectedItem="{Binding SelectedCompany}"
+                         BorderThickness="0"
+                         Background="Transparent">
+					<ListBox.ItemTemplate>
+						<DataTemplate>
+							<Border Padding="10" Margin="4" Background="#F9FAFB" CornerRadius="8">
+								<Grid ColumnDefinitions="2.2*,5*,2*">
+									<TextBlock Grid.Column="0"
+                                               Text="{Binding CompanyId}"
+                                               TextWrapping="Wrap"
+                                               Foreground="#4B5563"/>
+									<TextBlock Grid.Column="1"
+                                               Text="{Binding CompanyName}"
+                                               Margin="12,0,12,0"
+                                               Foreground="#111827"
+                                               FontWeight="SemiBold"/>
+									<TextBlock Grid.Column="2"
+                                               Text="{Binding CreatedAt, StringFormat='{}{0:dd.MM.yyyy HH:mm}'}"
+                                               Foreground="#4B5563"/>
+								</Grid>
+							</Border>
+						</DataTemplate>
+					</ListBox.ItemTemplate>
+				</ListBox>
+			</Grid>
+		</Border>
+
+		<TextBlock Grid.Row="3"
+                   Margin="4,14,0,0"
+                   Text="{Binding StatusMessage}"
+                   Foreground="#374151"/>
+	</Grid>
 </UserControl>

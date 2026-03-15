@@ -1,43 +1,41 @@
-﻿using CommunityToolkit.Mvvm.ComponentModel;
+﻿using Vending.Application.Auth;
 
 namespace Vending.Desktop.ViewModels;
 
-public partial class AppViewModel : ViewModelBase
+public class AppViewModel : ViewModelBase
 {
-    [ObservableProperty]
-    private ViewModelBase currentViewModel;
+    private readonly AppSession _session;
+    private readonly IAuthService _authService;
 
-    private readonly LoginViewModel _loginViewModel;
-    private readonly RegisterViewModel _registerViewModel;
-    private readonly ShellViewModel _shellViewModel;
+    private ViewModelBase _currentViewModel = null!;
+
+    public ViewModelBase CurrentViewModel
+    {
+        get => _currentViewModel;
+        set
+        {
+            _currentViewModel = value;
+            OnPropertyChanged();
+        }
+    }
 
     public AppViewModel()
     {
-        _loginViewModel = new LoginViewModel();
-        _registerViewModel = new RegisterViewModel();
-        _shellViewModel = new ShellViewModel();
+        _session = new AppSession();
+        _authService = new AuthService();
 
-        _loginViewModel.ShowRegisterRequested += OpenRegister;
-        _loginViewModel.LoginSucceeded += OpenShell;
-
-        _registerViewModel.ShowLoginRequested += OpenLogin;
-        _registerViewModel.RegisterSucceeded += OpenShell;
-
-        currentViewModel = _loginViewModel;
+        ShowLogin();
     }
 
-    private void OpenLogin()
+    private void ShowLogin()
     {
-        CurrentViewModel = _loginViewModel;
+        var loginVm = new LoginViewModel(_authService, _session);
+        loginVm.LoginSucceeded += OnLoginSucceeded;
+        CurrentViewModel = loginVm;
     }
 
-    private void OpenRegister()
+    private void OnLoginSucceeded()
     {
-        CurrentViewModel = _registerViewModel;
-    }
-
-    private void OpenShell()
-    {
-        CurrentViewModel = _shellViewModel;
+        CurrentViewModel = new ShellViewModel();
     }
 }
